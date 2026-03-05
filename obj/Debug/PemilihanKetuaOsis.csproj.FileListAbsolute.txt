@@ -1,0 +1,13 @@
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\bin\Debug\PemilihanKetuaOsis.exe.config
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\bin\Debug\PemilihanKetuaOsis.exe
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\bin\Debug\PemilihanKetuaOsis.pdb
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.csproj.AssemblyReference.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.csproj.SuggestedBindingRedirects.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.Calon.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.Properties.Resources.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.Voting.resources
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.csproj.GenerateResource.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.csproj.CoreCompileInputs.cache
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.exe
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.pdb
+D:\Jallaludin\Jallaludin_XIPPLG1_PD\PemilihanKetuaOsis\obj\Debug\PemilihanKetuaOsis.Dasboard.resources
